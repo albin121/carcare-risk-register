@@ -6,7 +6,7 @@ A company-level information security risk register for a **fictional** car servi
 
 ## What's in the workbook
 
-`CarCare_Risk_Register_v2.xlsx`
+`CarCare_Risk_Register.xlsx`
 
 | Tab | Purpose |
 |---|---|
@@ -35,9 +35,7 @@ Unauthorised access to customer data, phishing, weak passwords and no MFA, ex-em
 - Why each risk needs an owner and a dated action to be useful to management.
 - How to connect risks to ISO 27001 Annex A controls, the Essential Eight and NIST CSF.
 
-## Related project
 
-[Multi-agent user access review](../grokbot-access-review) (link this to your repo): a quarterly access review process that supports the access-control risks in this register.
 
 ## Skills demonstrated
 
